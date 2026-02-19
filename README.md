@@ -22,7 +22,7 @@ npm install @emailjs/browser
 npm run dev
 
 ## 🌐 Live Demo
-[View on Vercel](10681react-clone.vercel.app)
+(10681react-clone.vercel.app)
 
 ## 📬 Contact Form Setup
 Uses EmailJS for email delivery. Replace credentials in `AmazonClone.jsx` if needed.
